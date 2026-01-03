@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thu Quỳnh | Content Writer & Marketer</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css"
+    />
+    <style>
+      body {
+        background-color: #fff8f6;
+        color: #3b3b3b;
+        font-family: "Georgia", serif;
+      }
+      nav, footer {
+        background-color: #e8d3d1;
+      }
+      a, button {
+        background-color: #9db89a;
+        color: #fff;
+      }
+      a:hover, button:hover {
+        background-color: #87a285;
+      }
+      h2, h3 {
+        color: #6a7b68;
+      }
+      figure img {
+        border-radius: 10px;
+      }
+      .grid {
+        gap: 2rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="container-fluid">
+      <ul>
+        <li><strong>Thu Quỳnh</strong></li>
+      </ul>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact" role="button">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <div class="grid">
+        <section id="about">
+          <hgroup>
+            <h2>Thu Quỳnh</h2>
+            <h3>Content Writer & Content Marketer</h3>
+          </hgroup>
+          <p>
+            I'm a passionate storyteller helping brands connect with audiences
+            through thoughtful, authentic content. My focus is on crafting
+            messages that not only inform but inspire — blending creativity and
+            strategy with a touch of vintage warmth.
+          </p>
+
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=1000&q=80"
+              alt="Vintage typewriter on wooden desk"
+            />
+            <figcaption>
+              <a
+                href="https://unsplash.com/photos/black-vintage-typewriter-on-brown-wooden-table-b2e723bb3dbb"
+                target="_blank"
+                >Photo by Patrick Fore on Unsplash</a
+              >
+            </figcaption>
+          </figure>
+
+          <h3>My Approach</h3>
+          <p>
+            I believe great content begins with empathy — understanding what
+            your audience needs and speaking to them with clarity, sincerity, and
+            creativity. Whether it’s website copy, blogs, or brand storytelling,
+            I bring heart and strategy to every project.
+          </p>
+
+          <h3>Specialties</h3>
+          <p>
+            SEO blog writing • Brand storytelling • Content strategy •
+            Copywriting for websites & campaigns
+          </p>
+        </section>
+
+        <section id="portfolio">
+          <hgroup>
+            <h2>Portfolio Highlights</h2>
+            <h3>A glimpse of my work</h3>
+          </hgroup>
+
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80"
+              alt="Open notebook with pen and coffee"
+            />
+            <figcaption>
+              <a
+                href="https://unsplash.com/photos/opened-book-beside-black-ceramic-mug-1522202176988"
+                target="_blank"
+                >Photo by Startup Stock Photos on Unsplash</a
+              >
+            </figcaption>
+          </figure>
+
+          <p>
+            Explore samples of blogs, campaigns, and brand stories I’ve crafted
+            for clients in lifestyle, wellness, and creative industries.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <section aria-label="Subscribe example" id="contact">
+      <div class="container">
+        <article>
+          <hgroup>
+            <h2>Let's Collaborate</h2>
+            <h3>Reach out or subscribe for updates</h3>
+          </hgroup>
+          <form class="grid">
+            <input
+              type="text"
+              id="firstname"
+              name="firstname"
+              placeholder="Your name"
+              aria-label="Your name"
+              required
+            />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Your email"
+              aria-label="Your email"
+              required
+            />
+            <button type="submit" onclick="event.preventDefault()">Send</button>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <footer class="container">
+      <small>
+        <a href="#">© 2026 Thu Quỳnh</a> •
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+      </small>
+    </footer>
+  </body>
+</html>
